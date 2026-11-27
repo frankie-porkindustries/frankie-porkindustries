@@ -5,4 +5,4 @@ I run things at **Pork Industries**, a small studio making Minecraft mods, serve
 - 🎒 [Realistic Inventory](https://modrinth.com/mod/realistic-inventory), a Fabric mod
 - 🔊 More coming soon
 
-Most of my work happens in reviews, planning and releases. I work with AI tools, and every change is tested before it ships.
+Most of my work happens in reviews, planning and releases.
